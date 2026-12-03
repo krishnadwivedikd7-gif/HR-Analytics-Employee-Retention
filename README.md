@@ -6,6 +6,13 @@ An end-to-end HR Analytics project built using a synthetic dataset of 500 employ
 
 The project uses **Microsoft Excel and Power BI** to transform raw employee data into meaningful business insights and interactive dashboards.
 
+
+
+ <img width="837" height="666" alt="excel_dashboard" src="https://github.com/user-attachments/assets/c056e6bc-a009-42ba-8c13-9625d66876a6" />
+<img width="1042" height="657" alt="powerbi_dashboard" src="https://github.com/user-attachments/assets/8b7a231c-2340-40f1-8fdc-fe4220cf8c51" />
+
+
+
 ## Tools & Technologies
 
 - **Microsoft Excel:** Data analysis, PivotTables, charts, dashboard creation, slicers and reporting.
@@ -59,10 +66,7 @@ These findings indicate associations in the synthetic dataset, not proof of caus
 - Employee retention risk analysis.
 - Business insights and recommendations.
 
-  <img width="837" height="666" alt="excel_dashboard" src="https://github.com/user-attachments/assets/c056e6bc-a009-42ba-8c13-9625d66876a6" />
-<img width="1042" height="657" alt="powerbi_dashboard" src="https://github.com/user-attachments/assets/8b7a231c-2340-40f1-8fdc-fe4220cf8c51" />
-
-
+ 
 
 ## Disclaimer
 
